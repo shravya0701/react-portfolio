@@ -19,7 +19,8 @@ const Hero = () => {
         </h1>
 
         {/* Subtitle */}
-        <p className="lead mt-3">Software Engineer</p>
+        <h4>Full Stack Developer</h4>
+        <p className="lead mt-3">Designing, building, and deploying modern web applications</p>
 
         {/* Buttons */}
         <div className="mt-4">
