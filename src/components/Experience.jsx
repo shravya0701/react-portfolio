@@ -3,6 +3,16 @@ import React from "react";
 const Experience = () => {
   const experiences = [
     {
+      role: "Full-Stack Developer",
+      company: "inTune Systems Inc",
+      period: "May 2025 – Present",
+      description: [
+        "Developed and deployed full-stack web applications using Core Java, Spring Boot, React, and Node.js, improving system scalability and reducing page latency by 40%.",
+        "Implemented frontend UIs with HTML5, CSS3, and TypeScript, achieving pixel-perfect responsiveness across browsers and devices",
+        "Designed and optimized relational database schemas in MySQL and Oracle, implementing stored procedures and joins to enhance query performance by 30%.",
+      ],
+    },
+    {
       role: "Volunteer",
       company: "Youngstown State University",
       period: "2023 – 2025",
